@@ -1,4 +1,4 @@
-**I have used ASCII complaint symbols which, represent some things visually. **
+**I have used ASCII complaint symbols which, represent some things visually.**
 ***
 
 To start go to the code page and click `↓ Download` and select any of the options you are comfortable with.
